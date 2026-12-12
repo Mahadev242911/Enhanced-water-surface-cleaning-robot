@@ -52,3 +52,5 @@ Vision-based autonomous robot that detects floating waste using YOLO, navigates 
 - Waste classification (Plastic / Organic / Metal)
 - GPS-based autonomous path planning
 - Larger storage & swarm robots for rivers
+
+
